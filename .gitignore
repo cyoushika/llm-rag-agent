@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.ipynb_checkpoints/
+dist/
+build/
+*.egg-info/
+
+# Envs / Secrets
+.env
+.env.*
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Project data (用 .gitkeep 保留目录)
+data/*
+!data/.gitkeep
+indexes/*
+!indexes/.gitkeep
+logs/*
+!logs/.gitkeep
+outputs/*
+!outputs/.gitkeep
+cache/*
+!cache/.gitkeep
+
+# Misc
+*.log
