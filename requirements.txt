@@ -1,1 +1,11 @@
-# pinned deps will be added step-by-step
+# --- Core runtime (pinned) ---
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.8.2
+python-dotenv==1.0.1
+requests==2.32.3
+httpx==0.27.0
+jinja2==3.1.4
+loguru==0.7.2
+rich==13.7.1
+# RAG / Re-rank / Fine-tune deps 将在对应步骤单独追加，避免一次性装太多导致冲突
