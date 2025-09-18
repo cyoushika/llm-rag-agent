@@ -13,6 +13,7 @@ build/
 # Envs / Secrets
 .env
 .env_arm64
+.env_x86_64
 .env.*
 *.env
 
