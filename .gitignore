@@ -37,6 +37,8 @@ outputs/*
 !outputs/.gitkeep
 cache/*
 !cache/.gitkeep
+model/*
+!model/.gitkeep
 
 # Misc
 *.log
